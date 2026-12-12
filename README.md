@@ -15,11 +15,6 @@ npm run dev                  # http://localhost:3000
 - `/software-automation` Software & Automation division
 - `/api/contact` contact form endpoint (Resend)
 
-## Contact form (Resend)
-1. Create an account at resend.com and make an API key.
-2. Set `RESEND_API_KEY`, `CONTACT_TO` and `CONTACT_FROM` (see `.env.example`).
-3. Testing: with the default sender `onboarding@resend.dev`, Resend only delivers to the email you signed up to Resend with. Sign up with enterpriseuplink@gmail.com, or verify your own domain in Resend and use an address on it.
-
 ## Deploy on Vercel
 1. Push this folder to a GitHub repo.
 2. vercel.com/new → import the repo (framework: Next.js, no settings to change).
