@@ -2,11 +2,17 @@
 import { useEffect } from 'react';
 import { usePathname } from 'next/navigation';
 
-// Sets the accent colour (--a): green for IT Services, blue for Software & Automation.
+// Keeps consistent gold accent token and sets active division attribute for styling hooks.
 export default function AccentTheme() {
-    const path = usePathname();
-    useEffect(() => {
-        document.documentElement.style.setProperty('--a', path.startsWith('/software') ? '#7b93ff' : '#52d4bd');
-    }, [path]);
-    return null;
+  const path = usePathname();
+  useEffect(() => {
+    document.documentElement.style.setProperty('--a', '#d99b16');
+    const div = path.startsWith('/software')
+      ? 'software'
+      : path.startsWith('/it-services')
+        ? 'it'
+        : 'home';
+    document.documentElement.dataset.division = div;
+  }, [path]);
+  return null;
 }
